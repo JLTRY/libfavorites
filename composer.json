@@ -8,7 +8,6 @@
       "JLTRY\\LibFavorites\\": "src/"
     },
     "files": [
-      "src/readsync.body.php"
     ]
   },
   "require": {

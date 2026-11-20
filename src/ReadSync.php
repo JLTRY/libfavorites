@@ -7,7 +7,7 @@ abstract class ReadSync {
     {
         if (array_key_exists('jsonfile', $params)) {
             $jsonfile = $params['jsonfile'];
-            if (!file_exists($jsonfile)) { $result = 'File does not exist ' . $jsonfile; return; }
+            if (!file_exists($jsonfile)) { $result = 'File does not exist "' . $jsonfile . '"'; return; }
             $root = JsonFavorites::convertjsontoroot($jsonfile);
         } elseif (array_key_exists('htmlfile', $params)) {
             $htmlfile = $params['htmlfile'];
